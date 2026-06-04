@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SleepGuard AI</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>😴 SleepGuard AI</h1>
+
+        <div class="dashboard">
+
+            <div class="card">
+                <h2>Focus Score</h2>
+
+                <p id="focusScore">100%</p>
+
+                <div class="progress-container">
+                    <div class="progress-bar" id="progressBar"></div>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>Status</h2>
+                <p id="status">Waiting...</p>
+            </div>
+
+            <div class="card">
+                <h2>Study Timer</h2>
+                <p id="timer">00:00:00</p>
+            </div>
+
+            <div class="card">
+                <h2>Sleep Alerts</h2>
+                <p id="sleepCount">0</p>
+            </div>
+
+            <div class="card">
+                <h2>Focus %</h2>
+                <p id="focusPercentage">100%</p>
+            </div>
+
+        </div>
+
+        <div class="controls">
+            <button id="startBtn">Start Monitoring</button>
+            <button id="stopBtn">Stop Monitoring</button>
+            
+        </div>
+
+        <div class="video-section">
+            <video id="video" autoplay playsinline></video>
+            <canvas id="canvas"></canvas>
+        </div>
+
+        <h2 style="margin-top:40px;">Session History</h2>
+
+        <button id="clearHistoryBtn">
+            Clear History
+        </button>
+
+        <div id="sessionHistory"></div>
+
+        </div>
+
+        <script src="https://cdn.jsdelivr.net/npm/@mediapipe/face_mesh/face_mesh.js"></script>
+
+        <script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js"></script>
+
+        <script src="script.js"></script>
+    
+</body>
+</html>
